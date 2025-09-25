@@ -19,11 +19,17 @@ struct ContentView: View {
                 .tag(0)
                 .badge("")
             
+            BurnLogView()
+                .tabItem{
+                    Label("Burn Log", systemImage: "calendar")
+                }
+                .tag(1)
+            
             SettingView()
                 .tabItem{
                     Label("setting", systemImage: "gearshape")
                 }
-                .tag(1)
+                .tag(2)
         }
     }
 }
